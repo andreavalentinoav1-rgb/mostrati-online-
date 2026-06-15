@@ -1,0 +1,19 @@
+
+// Gestione del cambio tema (Chiaro / Scuro)
+const cambiaTemaBtn = document.getElementById("cambia-tema");
+
+cambiaTemaBtn.addEventListener("click", () => {
+    // Attiva o disattiva la classe 'dark' sul body
+    document.body.classList.toggle("dark");
+    
+    // Cambia aspetto e scritte del pulsante di switch
+    if (document.body.classList.contains("dark")) {
+        cambiaTemaBtn.textContent = "Tema Chiaro";
+        cambiaTemaBtn.style.backgroundColor = "#ffffff";
+        cambiaTemaBtn.style.color = "#333";
+    } else {
+        cambiaTemaBtn.textContent = "Tema Scuro";
+        cambiaTemaBtn.style.backgroundColor = "#f1c40f";
+        cambiaTemaBtn.style.color = "#000";
+    }
+});

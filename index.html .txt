@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siti Web Professionali | Andrea Valentino</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">AV WebDev</div>
+        <div class="nav-links">
+            <a href="#pacchetti">Servizi e Prezzi</a>
+            <a href="#contatti">Contatti</a>
+            <button id="cambia-tema" class="btn-tema">Tema Scuro</button>
+        </div>
+    </nav>
+
+    <header>
+        <h1>Realizzo il tuo Sito Web Professionale</h1>
+        <p>Soluzioni moderne, veloci e ottimizzate per far crescere la tua presenza online.</p>
+        <a href="#pacchetti" class="btn-header">Scopri il Servizio</a>
+    </header>
+
+    <section id="pacchetti" class="container">
+        <h2>Il Pacchetto Su Misura per Te</h2>
+        <p class="sottotitolo">Un'unica soluzione chiara, senza costi nascosti. Clicca su "Acquista Ora" per procedere al pagamento sicuro.</p>
+        
+        <div class="pacchetti">
+            
+            <div class="card unico">
+                <h2>Sito Web Personalizzato</h2>
+                <div class="prezzo"><span class="da">da</span> € 80</div>
+                <p>La soluzione ideale per lanciare la tua attività, il tuo blog o il tuo portfolio personale sul web.</p>
+                <ul class="caratteristiche">
+                    <li>Design moderno e reattivo (ottimizzato per smartphone)</li>
+                    <li>Sito statico ultra-veloce e sicuro</li>
+                    <li>Integrazione dei tuoi link social e contatti</li>
+                    <li>Codice pulito e ottimizzato per i motori di ricerca</li>
+                    <li>Supporto per la pubblicazione online</li>
+                </ul>
+                <a href="https://revolut.me/andreavr8i" target="_blank" class="btn">Acquista Ora</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contatti" class="contact-section">
+        <div class="contact-container">
+            <h2>Inizia il tuo progetto oggi</h2>
+            <p>Hai domande sulle personalizzazioni prima di procedere o desideri un preventivo specifico? Contattami direttamente:</p>
+            
+            <div class="contact-grid">
+                <div class="contact-box">
+                    <h3>Telefono & WhatsApp</h3>
+                    <p><a href="tel:+393485395825" class="contact-link">+39 348 539 5825</a></p>
+                </div>
+                
+                <div class="contact-box">
+                    <h3>Email</h3>
+                    <p><a href="mailto:andreavalentino.av1@gmail.com" class="contact-link">andreavalentino.av1@gmail.com</a></p>
+                </div>
+            </div>
+
+            <div class="payment-callout">
+                <p>Vuoi bloccare subito la tariffa base e avviare i lavori? Puoi effettuare il pagamento in totale sicurezza qui:</p>
+                <a href="https://revolut.me/andreavr8i" target="_blank" class="btn-revolut">Paga con Revolut</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Andrea Valentino. Tutti i diritti riservati.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
